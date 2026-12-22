@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test unit.test.mjs",
+    "test:db": "node --test db.test.mjs",
+    "test:config": "node --test config.test.mjs",
+    "test:e2e": "node e2e.mjs",
+    "test:auren": "node auren.mjs"
+  },
+  "devDependencies": { "pg": "^8.13.0" }
+}
